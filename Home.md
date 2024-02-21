@@ -1,3 +1,4 @@
+[генератор таблиц](https://www.tablesgenerator.com/markdown_tables)
 
 | пункт   | Django | CherryPy | шкала |
 |---------|--------|----------|-------|
