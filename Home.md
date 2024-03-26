@@ -1,1 +1,1 @@
- 
+ [Генератор таблиц](https://www.tablesgenerator.com/markdown_tables)
